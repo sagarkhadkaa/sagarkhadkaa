@@ -1,85 +1,130 @@
-<h1 align="center">Hi there 👋, I'm Sagar Khadka</h1>
-<h3 align="center">Full‑Stack Developer</h3>
+# Hi there 👋, I'm Sagar Khadka
 
-<p align="center">
-  <a href="https://sagarkhadka.info.np"><strong>Visit my portfolio website ➜ sagarkhadka.info.np</strong></a>
-</p>
+### Senior Software Engineer | Full-Stack Developer
 
----
-
-🎯 I’m a passionate developer based in Kathmandu, Nepal, specializing in building performant, user-friendly web applications using the modern JavaScript ecosystem. I focus on clean architecture, responsive design, and end-to-end product development.
-
-🌱 I specialize in **JavaScript** with modern frameworks like **React**, **Next.js**, **Node.js**, and **Express**, focusing on performance, responsiveness, and user experience.
-
-💡 I enjoy translating design mockups into functional, mobile-responsive interfaces with clean, performant code.
-
-🚧 Currently:
-- 🛠 Working with **React** and **Node.js** 
-- 🚀 Working on various **projects**
-- 🤝 Open to collaborations and exciting opportunities
-- 💬 Available for freelance and remote work
-- 📚 Continuously learning, sharing resources, and contributing to the developer community
+\<p align="center">
+&#x20; \<a href="[https://sagarkhadka.info.np](https://sagarkhadka.info.np)">
+&#x20;   \<strong>🌐 Visit My Portfolio → sagarkhadka.info.np\</strong>
+&#x20; \</a>
+\</p>
 
 ---
 
-## 💼 Worked on the following Projects
+### 👨‍💻 About Me
 
-- 🎫 **Buel Bucket** – Omnichannel ticketing platform that unifies customer interactions across voice, WhatsApp, Messenger, TikTok, and other channels.
-- 📞 **BuelPBX** – A comprehensive PBX management platform for building telephony workflows with extensions, dialplans, IVR systems, call queues, voice recordings, and more.
-- 🚀 **Getdesk** – A call-management dashboard featuring campaign forms, real-time agent monitoring, and responsive UIs.
-- 📦 **Wireless Inventory** – Multi-user inventory system with roles, transaction tracking, and sales reports.
-- 👥 **HRLabs** – HR management suite for payroll, leave, payslips, and employee data.
-- 🗂 **Listinfo** – All-in-one business solution including tickets, bookings, contacts, inventory, and chat integration.
+I'm a **Senior Software Engineer** based in Kathmandu, Nepal, with **5+ years of experience** designing, developing, and maintaining scalable web applications and software products.
 
----
-## 📈 GitHub Stats
+I specialize in full-stack development, with a strong focus on backend engineering, system architecture, API development, database design, and building performant, user-friendly applications.
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=sagarkhadkaa&label=Profile%20views&color=0e75b6&style=flat" alt="sagarkhadkaa" />
-</p>
+I enjoy solving complex engineering problems, improving application performance, designing maintainable architectures, and turning ideas into production-ready software.
 
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sagarkhadkaa&show_icons=true&locale=en&layout=compact" alt="sagarkhadkaa" />
-</p>
-
-
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sagarkhadkaa&" alt="sagarkhadkaa" /></p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img
-      src="https://github-profile-trophy.vercel.app/?username=sagarkhadkaa&theme=onedark&column=7&margin-w=15&margin-h=15"
-      alt="GitHub Profile Trophies"
-    />
-  </a>
-</p>
----
-
-## 🛠 Tech Stack
-
-![React](https://img.shields.io/badge/-React-20232A?style=flat&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript)
-![SCSS](https://img.shields.io/badge/-SCSS-CC6699?style=flat&logo=sass)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=flat&logo=tailwindcss)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-4EA94B?style=flat&logo=mongodb)
+- 💻 Specialized in **JavaScript, TypeScript, React, Next.js, Node.js, and Express.js**.
+- ⚙️ Experienced in designing REST APIs, database schemas, and scalable backend systems.
+- 🗄️ Working with relational and NoSQL databases, Redis, and query optimization.
+- 🚀 Experienced in Docker, Linux, CI/CD pipelines, and application deployment.
+- 📞 Hands-on experience with VoIP, SIP, Asterisk, and telephony systems.
+- 👥 Experienced in mentoring developers and collaborating with engineering teams.
+- 🌱 Currently exploring **Python, Django, Go, and AI Engineering**.
+- 🤝 Open to interesting collaborations and remote opportunities.
 
 ---
 
-## 📫 Contact & Links
+### 💼 Selected Projects
 
-[🌐 Portfolio](https://sagarkhadka.info.np)  
-[🔗 LinkedIn](https://www.linkedin.com/in/sagar-khadkaa)  
-📧 `sagarkhadka2069@gmail.com`  
-📍 Kathmandu, Nepal  
+Here are some of the products and platforms I've worked on:
+
+**🎫 Buel Bucket**
+An omnichannel ticketing and customer interaction platform integrating voice, WhatsApp, Messenger, TikTok, and other communication channels.
+
+**📞 BuelPBX**
+A comprehensive PBX management platform for configuring telephony workflows, extensions, dialplans, IVR systems, call queues, recordings, and more. Supports production telephony workloads exceeding 10,000 calls per day.
+
+**🚀 Getdesk**
+A call-management dashboard featuring campaign management, real-time agent monitoring, and responsive interfaces.
+
+**📦 Wireless Inventory**
+A multi-user inventory management system featuring role-based access control, transaction tracking, and sales reporting.
+
+**👥 HRLabs**
+An HR management suite covering employee management, payroll, leave management, and payslips.
+
+**🗂️ Listinfo**
+An all-in-one business management platform featuring tickets, bookings, contacts, inventory, and chat integration.
 
 ---
 
-**Let’s build something awesome together!**
+### 🛠️ Technical Skills
+
+**Languages**
+
+
+
+\
+
+
+**Frontend Development**
+
+
+
+
+\
+
+
+**Backend Development**
+
+
+
+\
+
+
+**Databases & Caching**
+
+
+
+\
+
+
+**DevOps & Tools**
+
+
+
+
+\
+
+
+**Other Technologies**
+
+
+\
+
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sagarkhadkaa&show_icons=true&theme=github_dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=sagarkhadkaa\&show_icons=true\&theme=github_dark\&hide_border=true\&count_private=true)" alt="Sagar's GitHub Statistics" />
+&#x20; \<img height="165" src="[https://github-readme-streak-stats.demolab.com?user=sagarkhadkaa&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.demolab.com?user=sagarkhadkaa\&theme=github-dark-blue\&hide_border=true)" alt="Sagar's GitHub Streak" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sagarkhadkaa&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sagarkhadkaa\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most Used Languages" />
+\</p>
+
+\<p align="left">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=sagarkhadkaa&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=sagarkhadkaa\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+\</p>
+
+---
+
+### 📫 Connect With Me
+
+\<p align="left">   \<a href="[https://sagarkhadka.info.np](https://sagarkhadka.info.np)" target="\_blank">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/sagar-khadkaa](https://www.linkedin.com/in/sagar-khadkaa)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:sagarkhadka2069\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+
+📍 Kathmandu, Nepal
+
+---
+
+\<p align="center">
+&#x20; \<strong>Building scalable software. Solving real-world problems. Learning continuously. 🚀\</strong>
+\</p>
