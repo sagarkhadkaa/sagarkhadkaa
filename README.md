@@ -46,8 +46,13 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sagarkhadkaa&" alt="sagarkhadkaa" /></p>
 
-<p align="left">
-  [![trophy](https://github-profile-trophy.vercel.app/?username=sagarkhadkaa)](https://github.com/ryo-ma/github-profile-trophy)
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img
+      src="https://github-profile-trophy.vercel.app/?username=sagarkhadkaa&theme=onedark&column=7&margin-w=15&margin-h=15"
+      alt="GitHub Profile Trophies"
+    />
+  </a>
 </p>
 ---
 
