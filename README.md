@@ -42,7 +42,7 @@
   <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sagarkhadkaa&show_icons=true&locale=en&layout=compact" alt="sagarkhadkaa" />
 </p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sagarkhadkaa&show_icons=true&locale=en" alt="sagarkhadkaa" /></p>
+
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sagarkhadkaa&" alt="sagarkhadkaa" /></p>
 
