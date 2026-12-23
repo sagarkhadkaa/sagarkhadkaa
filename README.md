@@ -109,17 +109,25 @@ An all-in-one business management platform featuring tickets, bookings, contacts
 
 ### 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sagarkhadkaa&show_icons=true&theme=github_dark&hide_border=true" alt="Sagar's GitHub Statistics" />
-  <img height="165" src="https://github-readme-streak-stats.demolab.com?user=sagarkhadkaa&theme=github-dark-blue&hide_border=true" alt="Sagar's GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagarkhadkaa&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-</p>
-
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=sagarkhadkaa&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sagarkhadkaa&label=Profile%20views&color=0e75b6&style=flat" alt="sagarkhadkaa" />
+</p>
+
+<p>
+  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sagarkhadkaa&show_icons=true&locale=en&layout=compact" alt="sagarkhadkaa" />
+</p>
+
+
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sagarkhadkaa&" alt="sagarkhadkaa" /></p>
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img
+      src="https://github-profile-trophy.vercel.app/?username=sagarkhadkaa&theme=onedark&column=7&margin-w=15&margin-h=15"
+      alt="GitHub Profile Trophies"
+    />
+  </a>
 </p>
 
 ---
